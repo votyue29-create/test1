@@ -16,7 +16,7 @@ app.use(express.static('public'));
 app.use(methodOverride('_method'));
 
 app.get('/', (req, res) => {
-    res.send('Hello World!!');
+    res.send('/contacts');
 });
 
 app.use("/contacts", require("./routes/contactRoutes"));
